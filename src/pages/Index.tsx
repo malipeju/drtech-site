@@ -1,17 +1,26 @@
-// Update this page (the content is just a fallback if you fail to update the page)
-
-import { MadeWithDyad } from "@/components/made-with-dyad";
+import React from 'react';
+import Header from '@/sections/Header';
+import Hero from '@/sections/Hero';
+import Services from '@/sections/Services';
+import Differentials from '@/sections/Differentials';
+import About from '@/sections/About';
+import Products from '@/sections/Products';
+import CTA from '@/sections/CTA';
+import Footer from '@/sections/Footer';
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-gray-600">
-          Start building your amazing project here!
-        </p>
-      </div>
-      <MadeWithDyad />
+    <div className="min-h-screen bg-white selection:bg-[#0066CC]/30 selection:text-[#0A2540]">
+      <Header />
+      <main>
+        <Hero />
+        <Services />
+        <Differentials />
+        <About />
+        <Products />
+        <CTA />
+      </main>
+      <Footer />
     </div>
   );
 };

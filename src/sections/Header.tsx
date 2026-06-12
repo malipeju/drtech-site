@@ -17,6 +17,8 @@ const Header = () => {
   const navItems = [
     { label: 'Início', href: siteConfig.links.home },
     { label: 'Serviços', href: siteConfig.links.services },
+    { label: 'Produtos', href: siteConfig.links.products },
+    { label: 'Clientes', href: siteConfig.links.clients },
     { label: 'Sobre', href: siteConfig.links.about },
     { label: 'Contato', href: siteConfig.links.contact },
   ];
@@ -37,7 +39,10 @@ const Header = () => {
               {item.label}
             </a>
           ))}
-          <Button className="bg-[#0066CC] hover:bg-[#0052a3] text-white rounded-full px-6">
+          <Button 
+            className="bg-[#0066CC] hover:bg-[#0052a3] text-white rounded-full px-6"
+            onClick={() => window.open(`https://wa.me/${siteConfig.contact.whatsapp}`, '_blank')}
+          >
             Solicitar Orçamento
           </Button>
         </nav>
@@ -61,7 +66,10 @@ const Header = () => {
               {item.label}
             </a>
           ))}
-          <Button className="bg-[#0066CC] w-full py-6 text-lg">
+          <Button 
+            className="bg-[#0066CC] w-full py-6 text-lg"
+            onClick={() => window.open(`https://wa.me/${siteConfig.contact.whatsapp}`, '_blank')}
+          >
             Solicitar Orçamento
           </Button>
         </div>

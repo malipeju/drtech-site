@@ -3,6 +3,7 @@ import Header from '@/sections/Header';
 import Hero from '@/sections/Hero';
 import Services from '@/sections/Services';
 import Differentials from '@/sections/Differentials';
+import Clients from '@/sections/Clients';
 import About from '@/sections/About';
 import Products from '@/sections/Products';
 import CTA from '@/sections/CTA';
@@ -16,6 +17,7 @@ const Index = () => {
         <Hero />
         <Services />
         <Differentials />
+        <Clients />
         <About />
         <Products />
         <CTA />
